@@ -1,0 +1,9 @@
+spree@example.com / spree123
+
+Dump lena -
+
+pg_dump -U postgres vaporcart_dump_import > vaporcart_12-oct.sql
+
+dump dalna -
+
+psql -h vaporcart.ckhgrjazwwyx.ap-northeast-1.rds.amazonaws.com -U postgres -d vaporcart -f vaporcart_12-oct.sql
